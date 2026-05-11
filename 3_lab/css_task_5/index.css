@@ -1,0 +1,8 @@
+.circle {
+    width: 60px;
+    height: 60px;
+    background: blue;
+    border-radius: 50%;
+    position: fixed;
+    transition: transform 0.05s ease-out; 
+}

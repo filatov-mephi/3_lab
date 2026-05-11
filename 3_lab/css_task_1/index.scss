@@ -1,0 +1,60 @@
+$color-odd: red;
+$color-even: blue;
+$table-bg: aqua;
+$border: 2px solid black;
+$font-main: "Times New Roman", serif;
+
+body {
+    font-family: $font-main;
+}
+
+.wrapper {
+    display: flex;
+    gap: 1ch;
+    font-size: 24px;
+    margin-bottom: 20px;
+
+    .colorized {
+        span { 
+            &:nth-child(odd) {
+                color: $color-odd;
+            }
+            &:nth-child(even) {
+                color: $color-even;
+            }
+        }
+    }
+    
+    .link a {
+        color: blue;
+        text-decoration: underline;
+    }
+}
+
+.italic { 
+    font-style: italic; 
+}
+.underline { 
+    text-decoration: underline; 
+}
+.bold { 
+    font-weight: 600; 
+}
+
+table {
+    width: 900px;
+    border-collapse: collapse;
+    color: black;
+    font-size: 28px;
+    background-color: $table-bg;
+    
+    td {
+        border: $border;
+        padding: 10px;
+    }
+}
+
+.old-price {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+}

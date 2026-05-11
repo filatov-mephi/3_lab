@@ -1,0 +1,27 @@
+.Mobile {
+    display: block;
+}
+.Tablet,
+.Desktop {
+    display: none;
+}
+
+/* Tablet (ширина экрана ≥ 768px) */
+@media (min-width: 768px) {
+    .Mobile {
+        display: none;
+    }
+    .Tablet {
+        display: block;
+    }
+}
+
+/* Desktop (ширина экрана ≥ 1024px) */
+@media (min-width: 1024px) {
+    .Tablet {
+        display: none;
+    }
+    .Desktop {
+        display: block;
+    }
+}

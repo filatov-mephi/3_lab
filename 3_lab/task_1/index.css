@@ -1,0 +1,38 @@
+
+body {
+    font-family: "Times New Roman", serif;
+}
+
+.wrapper {
+    display: flex;
+    gap: 1ch;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.underline {
+    text-decoration: underline;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+table {
+    width: 900px;
+    border-collapse: collapse;
+    color: rgb(0, 0, 0);
+    font-size: 28px;
+}
+
+td {
+    border: 2px solid rgb(0, 0, 0);
+    padding: 10px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    text-decoration-thickness: 2px;
+}

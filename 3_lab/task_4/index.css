@@ -1,0 +1,11 @@
+#display {
+    width: 200px;
+    border: 1px solid black;
+    padding: 10px;
+    text-align: right;
+    margin-bottom: 5px;
+}
+.row button {
+    width: 50px;
+    height: 40px;
+}
